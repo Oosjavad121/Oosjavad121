@@ -1,15 +1,9 @@
+# <p align="center">Hi 👋, Im Mehrab</p>
 
-<p align="center"> سلام من محرابم 👋</p>
+<p>Im learning C right now </br>I just have knowledge about html and css</p>
+Fun fact I dont understand why should i learn C when AI is here.
+<p>Connect with me: oosjavad121@gmail.com</p>
 
-
-
-
-A junior developer from Iran
-🔭 I’m currently working on C beginner projects.
-🌱 I’m currently learning C language
-📫 How to reach me oosjavad121@gmail.com
-⚡ Fun fact I dont understand why should i learn C when AI is here.
-Connect with me: `oosjavad121@gmail.com`
 
 ---------------
 
