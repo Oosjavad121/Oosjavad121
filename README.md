@@ -1,5 +1,5 @@
 
-<p style="text-align: center;"> سلام من محرابم 👋</p>
+<p align="center"> سلام من محرابم 👋</p>
 
 
 
